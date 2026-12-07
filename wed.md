@@ -35,6 +35,18 @@
 - [The Role of Vertical Humidity Structure in Shallow-to-Deep Convective Transitions over the Amazon: A WRF-LES Sensitivity Study](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2096905), Chetan Gurung
 - [Comparing Boundary Layer and Convective Dynamics over the Continental United States using data from the Atmospheric Radiation Mission](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2085834), Nathanael Zhixin Wong
 
+❄️ **[C31B](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285370) Snow Albedo Dynamics: Drivers, Observations, and Modeling Across Diverse Snow Environments I**  
+📍 2005 West · 08:30–10:00  
+_Snow albedo: grain growth and meltwater change reflectance._  
+- **08:30** [Challenges in representing dynamic snow albedo in Earth System Models](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2064600), Mark Flanner
+- **09:00** [Quantifying interactions between cloud and snow properties on the broadband albedo of snowpacks in the Colorado Rockies](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2095057), William J Rudisill
+- **09:15** `snow LWC` [Quantifying the Impact of Snowpack Liquid Water Content (LWC) on Near-Infrared Surface Albedo Through In Situ Measurements and Radiative Transfer Modeling](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2080605), Paul Tudes
+
+❄️ **[H31W](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/279746) Machine Learning for Snow: Model Development, Applications, and Lessons Learned II**  
+📍 Poster Hall ABC (South) · Poster 08:30–12:00  
+- `hybrid snow model` [Hybrid Differentiable Mass and Energy Conserving Snow Models for Predicting Snow Water Equivalent](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2093716), Sadaf Moghisi
+- [Evaluating Various Machine Learning Models for Snow Water Equivalent and Snow Depth Prediction Across Temporal, Regional, Spatial, and Spatiotemporal Holdouts](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2072810), Dr. Hongxiang Yan
+
 🟡 **[A31B](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/283239) Future Horizons in Climate Science: Turco Lectureship - Presented by Pedro DiNezio**  
 📍 2022-2024 West · 09:00–10:00  
 - **09:10** [New Horizons in Climate Prediction: Rediscovering Ocean–Atmosphere Coupling](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2100107), Pedro DiNezio
@@ -59,6 +71,11 @@ _Co-authored talk at 10:51 (presented by Dien Wu)._
 🟣 **[A32F](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285089) The Madden-Julian Oscillation and Convectively Coupled Waves in the Tropics: Observations, Theory, Modeling, and Prediction I**  
 📍 3000 West · 10:30–12:00  
 - **11:26** [The Role of Shallow Convection in Modulating the Eastward Propagation of the Madden–Julian Oscillation](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2063508), Yan Liu
+
+❄️ **[C32B](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285345) Integrating Advanced Snow Observations and Emerging Technologies into Operational Water Supply Environments I**  
+📍 2005 West · 10:30–12:00  
+- **10:30** [Snow-Informed Reservoir Operations: A USACE R&D Effort to Advance Water Management in Snow-Dominated Watersheds](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2081165), Wyatt Reis
+- **10:50** `SnowModel` [Improving Operational Snowmelt Runoff Forecasting Through Satellite-Informed High-Resolution Snow Modeling](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2091883), Claudia Leon Salazar
 
 🟡 **[OS32B](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/283293) Rachel Carson Lecture - Presented by Jacqueline Grebmeier**  
 📍 2022-2024 West · 10:30–12:00  
@@ -93,6 +110,19 @@ _Enhanced weathering on land._
 - **15:10** [What Makes Boundary Layer Convergence Lines So Effective at Deep-Convection Initiation?](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2080896), Shanhe Liu
 - **15:20** [Greater environmental humidity leads to greater updraft dilution](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2093307), Seth Seidel
 
+❄️ **[C33A](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285367) Quantifying Spatial and Temporal Variability of Snow and Snow Processes I**  
+📍 2005 West · 14:15–15:45  
+_Clashes with the Randerson lecture._  
+- **14:40** `snow T profile` [Five-Centimeter Snowpack Temperature Profiling Reveals Fine-Scale Thermal Structure in the Indian Himalaya.](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2079932), Raj Kumar Mishra
+- **14:50** `avalanche terrain` [A Multi-Temporal Sentinel-2 Forest Canopy Cover Model for Avalanche Terrain Mapping: Comparison with Global Products in Western Canada](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2095606), John Sykes
+- **15:10** `Crocus` [Assessing SWE Retrievals From Simulated X- and Ku-Band Radar Observations Across Alaska Snow Environments](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2097222), Jack Tarricone
+
+❄️ **[C33E](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/280621) Integrating Advanced Snow Observations and Emerging Technologies into Operational Water Supply Environments II**  
+📍 Poster Hall ABC (South) · Poster 14:15–17:45  
+- `snow DA` [Assimilating Lidar and In-Situ Community Snow Measurements to Improve Snowpack Estimates](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2081566), Zachariah J Butler
+- [Beyond the Pit: A Novel Infrared Approach to Snowpack Temperature and Cold Content for Snow Surveys](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2081238), Joseph Ammatelli
+- [Continuous snow mass and energy balance data collected in the Upper Colorado River Basin for the USGS Next Generation Water Observing System (NGWOS)](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2076372), Graham A Sexstone
+
 🟡 ✅ **[GC33B](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/283263) Stephen Schneider Lecture - Presented by James Randerson**  
 📍 2022-2024 West · 14:15–15:45  
 _Climate and human drivers of fire._  
@@ -126,6 +156,14 @@ _17:00–17:45 in 3001 West._
 
 🟣 **[A34C](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285070) Aerosol-Cloud-Radiation Interactions and Relevant Processes for Climate Forcing in Earth System Models I**  
 📍 3006 West · 16:15–17:45  
+
+❄️ **[C34A](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285352) Modeling of the Cryosphere: Seasonal Snow I**  
+📍 2005 West · 16:15–17:45  
+_Best oral snow-modeling session. Clashes with A34E and A34G._  
+- **16:15** `iSnobal` [What’s in a Snow Model? A Four-Decade Legacy of iSnobal Development](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2066861), Andrew R Hedrick
+- **17:10** [On the Darcification of the Snow Module in ParFlow-Community Land Model](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2081468), Mohammad Afzal Shadab
+- **17:20** `rain-on-snow` [Can Operational Model Concepts Emulate the Snowpack Response to Rain-on-Snow?](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2078790), Kayden Haleakala
+- **17:30** `Crocus DA` [Assimilation of synthetic radar backscatter observations at Ku-band to improve SWE estimates](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2091518), Nicolas Leroux
 
 ## ⏰ 18:00–19:00
 🟠 **[TH35G](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/282085) Braiding Fire Wisdom: Tribal Knowledge and Cultural Fire Where Science Connects**  

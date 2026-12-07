@@ -47,6 +47,20 @@ _Part I of your PBL session._
 🟣 **[A41M](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/284767) Global and Regional Efforts to Improve Prediction Through Observations, Modeling, and Process Experiments: GPEX and TPOS II**  
 📍 Poster Hall ABC (South) · Poster 08:30–12:00  
 
+❄️ **[C41E](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/279727) Modeling of the Cryosphere: Seasonal Snow II**  
+📍 Poster Hall ABC (South) · Poster 08:30–12:00  
+_Best ski-related pick (Jonas, SLF Switzerland). Visit around 10:00, before your talk._  
+- `★ ski pick` [Combining the Latest Advances in Snow Modeling and Data Assimilation into Simulations over the Entire European Alps](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2091597), Tobias Jonas
+- [Mapping the Mismatch: Snow Models vs NASA SnowEx Observations in Two Alaska Domains](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2084571), Melissa Wrzesien
+- [Evaluating modeled snowpack representation across varying topographic and vegetation settings via remote sensing in the Jordan River Basin, UT](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2091749), Max Knowlton
+
+❄️ **[C41F](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/280497) Quantifying Spatial and Temporal Variability of Snow and Snow Processes II**  
+📍 Poster Hall ABC (South) · Poster 08:30–12:00  
+- `crust` [Diel and seasonal cycles of snow hardness predict changes in activity patterns for roe deer but not mountain hares](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2072132), Catherine M Breen
+- `avalanche` [Understanding Arctic Avalanche Cycles through Radar Remote Sensing and Snowpack Modeling: A Pilot Study from the Eastern Alaska Range](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2077432), Pascal Buri
+- `layers` [Evolution of Snow Metamorphism Through Winter and Spring Based on Field Observation and Isotopic and Chemical Tracers in the Great Lakes Basin](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2096908), Fengjing Liu
+- [35 years of distributed snow modeling: how far have we come?](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2094696), Thomas H Painter
+
 🟡 **[GC41D](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/283266) The Bert Bolin Global Environmental Change Lecture - Presented by Rong Fu**  
 📍 2022-2024 West · 08:30–10:00  
 - **08:40** [Understanding Extreme Droughts over the Western and Central United States: Driven by and Serving Societal Needs](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2098719), Rong Fu
@@ -100,6 +114,10 @@ _MUST SEE: the EDMF talk is first, at 14:15. Arrive early._
 _15:35 talk next door (3005 West)._  
 - **14:45** [How does cloud-scale environmental variability affect shallow convection and its transition to deep convection?](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2093345), Heng Xiao
 - **15:35** `entrainment / detrainment` [A New Approach for Simultaneous Estimation of Entrainment and Detrainment Rates in Deep Convective Clouds](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2067044), Lei Zhu
+
+❄️ **[C43C](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/279557) Machine Learning in the Cryosphere III**  
+📍 Poster Hall ABC (South) · Poster 14:15–17:45  
+- `Alps snow-depth emulator` [State aware emulation of snow depth evolution over the European Alps with MARIA](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2092096), Racheet Matai
 
 🟡 **[H43A](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/283275) Paul A. Witherspoon Lecture - Presented by Simone Fatichi**  
 📍 2022-2024 West · 14:15–15:45  

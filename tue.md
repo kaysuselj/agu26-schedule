@@ -141,6 +141,12 @@ _Uses the MYNN-EDMF PBL scheme (NOAA RRFSv2)._
 - [COHERENT STRUCTURE PARAMETERIZATION FOR TROPICAL MCS IN GCMS](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2097086), Mitchell W Moncrieff
 - [A sub-grid parameterization scheme for topographic vertical motionin CAM5-SE](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2066544), Yaqi Wang
 
+❄️ **[C23D](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/280534) Monitoring and Modeling Wet Snow and Firn: Challenges, Opportunities, and Implications Poster**  
+📍 Poster Hall ABC (South) · Poster 14:15–17:45  
+_Wet snow and meltwater. Mostly Greenland firn, so optional._  
+- `wet-snow mapping, Utah` [Integrating SAR and in situ data for wet snow mapping threshold validation in Utah and the Himalaya](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2077177), Smriti Srivastava
+- [Microwave Radiometric Retrieval of Liquid Water Content in Greenland Snow and Firn: Algorithm Development, Challenges, and Progress](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2096698), Alamgir Hossan
+
 ## ⏰ 16:15–17:45
 ⚫ ✅ **[B24D](https://agu.confex.com/agu/agu26/meetingapp.cgi/Session/285049) Intersections of Ecology, Hydrology, and Climatology in Earth’s Drylands II**  
 📍 3011 West · 16:15–17:45  

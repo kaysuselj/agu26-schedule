@@ -1,3 +1,11 @@
+# 👉 [OPEN THE SCHEDULE](https://kaysuselj.github.io/agu26-schedule/)
+
+**https://kaysuselj.github.io/agu26-schedule/**: open this link in Safari or Chrome on your phone. Don't tap the `.html` files in this repo; GitHub shows those as code.
+
+Days: [Tue 8](https://kaysuselj.github.io/agu26-schedule/tue.html) · [Wed 9](https://kaysuselj.github.io/agu26-schedule/wed.html) · [Thu 10](https://kaysuselj.github.io/agu26-schedule/thu.html)
+
+---
+
 # AGU26 Fall Meeting: my schedule, Tue 8 to Thu 10 Dec
 
 - [Tuesday 8 Dec](tue.md)
